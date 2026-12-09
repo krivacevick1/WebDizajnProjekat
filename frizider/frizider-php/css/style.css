@@ -1,0 +1,96 @@
+@font-face { font-family: "Open Sans"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("fonts/open-sans-latin-400-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122; }
+@font-face { font-family: "Open Sans"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("fonts/open-sans-latin-ext-400-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Open Sans"; font-style: normal; font-weight: 600; font-display: swap;
+  src: url("fonts/open-sans-latin-600-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122; }
+@font-face { font-family: "Open Sans"; font-style: normal; font-weight: 600; font-display: swap;
+  src: url("fonts/open-sans-latin-ext-600-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Open Sans"; font-style: normal; font-weight: 700; font-display: swap;
+  src: url("fonts/open-sans-latin-700-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122; }
+@font-face { font-family: "Open Sans"; font-style: normal; font-weight: 700; font-display: swap;
+  src: url("fonts/open-sans-latin-ext-700-normal.woff2") format("woff2");
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+
+* { box-sizing: border-box; }
+body { margin: 0; font-family: "Open Sans", Arial, sans-serif; font-size: 15px; background: #fff; color: #222; line-height: 1.45; }
+.container { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+main.container { padding-top: 16px; padding-bottom: 30px; min-height: 70vh; }
+a { color: #1a5fb4; }
+h1 { font-size: 1.6rem; margin: 6px 0 12px; }
+h2 { font-size: 1.2rem; margin: 0 0 8px; }
+h3 { font-size: 1rem; margin: 0 0 4px; }
+
+.topbar { background: #2e7d4f; color: #fff; }
+.nav { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 6px; padding-top: 8px; padding-bottom: 8px; }
+.brand { color: #fff; font-weight: 700; text-decoration: none; font-size: 1.1rem; }
+nav { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: center; }
+nav a { color: #fff; text-decoration: none; }
+nav a:hover, nav a.aktivno { text-decoration: underline; }
+nav a.aktivno { font-weight: 700; }
+.korisnik { color: #d7efe0; }
+.inline { display: inline; margin: 0; }
+.link-dugme { background: none; border: none; color: #fff; cursor: pointer; font: inherit; padding: 0; text-decoration: underline; }
+
+.poruka { padding: 8px 12px; border: 1px solid; margin-bottom: 12px; }
+.poruka.ok { background: #e8f5ec; border-color: #2e7d4f; }
+.poruka.greska { background: #fdeaea; border-color: #c0392b; }
+
+.dugme { display: inline-block; background: #efefef; color: #000; border: 1px solid #767676; padding: 5px 12px; font: inherit; cursor: pointer; text-decoration: none; border-radius: 0; }
+.dugme:hover { background: #e0e0e0; }
+.dugme.opasno { background: #f5d5d5; }
+.dugmad { display: flex; gap: 8px; flex-wrap: wrap; }
+
+label { display: block; margin-bottom: 8px; }
+input, select { display: block; width: 100%; margin-top: 3px; padding: 6px 8px; border: 1px solid #767676; border-radius: 0; font: inherit; color: #000; background: #fff; }
+.forma-red { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; }
+.forma-red label { flex: 1 1 150px; margin: 0; }
+.forma-kartica { max-width: 380px; margin: 16px 0; }
+.pomocni { color: #666; font-size: .9rem; }
+
+.kartice { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-bottom: 12px; }
+.kartice.dvije { grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.kartica { border: 1px solid #bbb; padding: 12px; margin-bottom: 12px; }
+.kartice .kartica { margin-bottom: 0; }
+.kartica.centar { text-align: center; }
+.sekcija { margin-top: 20px; }
+.hero { padding: 16px 0; }
+.hero p { max-width: 640px; }
+
+.tabela-omot { overflow-x: auto; margin-bottom: 12px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { text-align: left; padding: 5px 8px; border: 1px solid #bbb; vertical-align: top; }
+th { background: #eee; }
+table.namirnice { font-size: .9rem; }
+tr.isteklo td { background: #fbe3e3; }
+tr.uskoro td { background: #fff6d6; }
+.status-isteklo { color: #b00020; font-weight: 700; }
+.status-uskoro { color: #9a5b00; font-weight: 700; }
+.status-svjeze { color: #1d6b3a; }
+form.u-tabeli { margin: 0; }
+
+.oznaka { font-size: .85rem; margin-left: 6px; }
+.oznaka.uskoro { color: #9a5b00; }
+.oznaka.svjeze { color: #1d6b3a; }
+.oznaka.isteklo { color: #b00020; }
+.oznaka.kat { color: #666; }
+
+.prazno { border: 1px dashed #999; padding: 16px; text-align: center; color: #666; margin-bottom: 12px; }
+.recept-glava { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; }
+.sastojci { list-style: none; padding: 0; margin: 8px 0; display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.sastojci .ima { color: #1d6b3a; }
+.sastojci .nema { color: #888; }
+.koraci { margin: 8px 0 0; padding-left: 20px; }
+.lista-potrosnje { list-style: none; padding: 0; margin: 0 0 8px; }
+.lista-potrosnje li { padding: 4px 0; }
+.clanovi { list-style: none; padding: 0; }
+.clanovi li { padding: 4px 0; }
+.qr { width: 220px; height: 220px; margin: 0 auto; }
+.kod { font-size: 1.4rem; letter-spacing: .15em; }
+
+.footer { text-align: center; color: #666; font-size: .85rem; padding: 14px 0 24px; }
